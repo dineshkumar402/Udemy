@@ -51,6 +51,9 @@ body {
     gap: 10px;
 
 }
+.navbar__s4{
+    display: none;
+}
 .mylearning{
     position:relative ;
     cursor: pointer;
@@ -101,7 +104,7 @@ body {
     position: relative;
 }
 .sale-img__offer{
-    width: 30%;
+    width: 35%;
     border: solid black 2px ;
     position: absolute;
     top: 10%;
@@ -146,7 +149,9 @@ body {
 }
 
 .cs-card {
-    width: 250px;
+   flex-basis: 20%;
+   flex-grow: 1;
+   margin: 5px;
 }
 
 .cs-card img {
@@ -215,3 +220,27 @@ body {
     justify-content: space-between;
     align-items: center;
 }
+
+@media screen and (max-width: 800px) {
+body{
+    font-size: 10px;
+}
+}
+@media screen and (max-width: 600px) {
+    .cs-card{
+    flex-basis: 40%;
+}
+    .cat{
+        display: none;
+    }
+    .navbar__s2,.navbar__s3{
+        display: none;
+    }
+    .navbar__s4{
+        display: block;
+    }
+}
+
+
+
+    
